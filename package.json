@@ -1,0 +1,12 @@
+{
+  "name": "service",
+  "private": true,
+  "scripts": {
+    "db:link": "npx supabase link --project-ref \"${SUPABASE_PROJECT_REF:-oaesrcdoswaevwbjoptu}\" --yes",
+    "db:push": "npx supabase db push --yes",
+    "db:apply": "bash scripts/apply-migration.sh"
+  },
+  "devDependencies": {
+    "supabase": "^2.84.2"
+  }
+}
